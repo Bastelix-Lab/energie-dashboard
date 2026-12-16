@@ -1,0 +1,17 @@
+# Zeilenenden konsistent halten über Linux <-> Windows:
+# Textdateien als LF im Repo, beim Checkout pro Plattform.
+* text=auto
+
+# Binärdateien explizit (kein eol-Handling, keine Diffs)
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.webp  binary
+*.ico   binary
+*.pdf   binary
+*.zip   binary
+*.mp4   binary
+*.mov   binary
+*.woff  binary
+*.woff2 binary
